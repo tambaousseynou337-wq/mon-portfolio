@@ -589,6 +589,62 @@ a:hover {
     margin: 0;
 }
 
+/* ---------- Certifications ---------- */
+.grille-certificats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.carte-certificat {
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.carte-certificat:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+}
+
+.certificat-icone {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: var(--primaire-pale);
+    color: var(--primaire);
+    display: grid;
+    place-items: center;
+    margin-bottom: 16px;
+}
+
+.certificat-icone svg {
+    fill: currentColor;
+}
+
+.carte-certificat h3 {
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.certificat-organisme {
+    color: var(--primaire);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.certificat-annee {
+    color: var(--texte-doux);
+    font-size: 0.85rem;
+    margin: 2px 0 0;
+}
+
+.carte-certificat .btn {
+    margin-top: 18px;
+    align-self: flex-start;
+}
+
 /* ---------- Projets : cartes avec aperçu ---------- */
 .grille-projets {
   display: grid;
